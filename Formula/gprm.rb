@@ -6,6 +6,12 @@ class Gprm < Formula
   sha256 "6426a53f55bf61b7151d1549e02f353168482fd98e9b7dd1c88f9ca6f36a347c"
   head "https://github.com/mikeoertli/github-pr-monitor.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/mikeoertli/homebrew-tap/releases/download/gprm-1.2.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "992a5388361dfb9efe8067ca4d875ee25e804f08d08be6bb1f07a33edd521559"
+    sha256 cellar: :any,                 x86_64_linux: "0067a62947f98665f80ae03256991af1bd2a9e4821cbc96068178d312d11e10c"
+  end
+
   depends_on "go" => :build
   depends_on "gh"
 
