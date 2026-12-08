@@ -6,6 +6,12 @@ class ShellCharmProgress < Formula
   sha256 "6f7347b0c9ba05566daa462b43f38704d6e1a9c894f8421a19abce39f9b86b37"
   head "https://github.com/mikeoertli/shell-charm-progress.git", branch: "main"
 
+  bottle do
+    root_url "https://github.com/mikeoertli/homebrew-tap/releases/download/shell-charm-progress-1.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "1df09c0b510179ae6d6af2b7693adb76a6f73cd96428b247e18ccae6598b3a02"
+    sha256 cellar: :any,                 x86_64_linux: "a1564210ea3ba309f11502c1a5560562c3910cb0f1eb07f9c822abdf227dfb50"
+  end
+
   depends_on "go" => :build
 
   def install
