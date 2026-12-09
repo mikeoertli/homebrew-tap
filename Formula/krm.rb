@@ -1,9 +1,9 @@
 class Krm < Formula
   desc "Monitor Kubernetes resource usage in the terminal"
   homepage "https://github.com/mikeoertli/kube-resource-monitor"
-  url "https://github.com/mikeoertli/kube-resource-monitor/archive/b3fc8f4025347fc6a5ab549a98f263c3c2a86b26.tar.gz"
-  version "1.4.0"
-  sha256 "c889284b02246436083811204e27bc7bc6d25f1594f7f32159b792908dad3ba8"
+  url "https://github.com/mikeoertli/kube-resource-monitor/archive/610958b8e7f322abca9d4cbe45ad9e196bda4d34.tar.gz"
+  version "1.6.0"
+  sha256 "f5b17b9687e35a23a33bd5b7f4db351afdf542ed622e40b49a5e1508c2bbbf96"
   license "MIT"
   head "https://github.com/mikeoertli/kube-resource-monitor.git", branch: "main"
 

@@ -1,12 +1,12 @@
 {
   "krm": {
     "repository": "mikeoertli/kube-resource-monitor",
-    "commit": "b3fc8f4025347fc6a5ab549a98f263c3c2a86b26",
-    "version": "1.4.0",
-    "ref": "v1.4.0",
+    "commit": "610958b8e7f322abca9d4cbe45ad9e196bda4d34",
+    "version": "1.6.0",
+    "ref": "v1.6.0",
     "snapshot": false,
     "private": false,
-    "sha256": "c889284b02246436083811204e27bc7bc6d25f1594f7f32159b792908dad3ba8",
+    "sha256": "f5b17b9687e35a23a33bd5b7f4db351afdf542ed622e40b49a5e1508c2bbbf96",
     "revision": 0
   },
   "gprm": {
@@ -21,22 +21,22 @@
   },
   "kcm": {
     "repository": "mikeoertli/kube-context-manager",
-    "commit": "4d83d2fbb188d8c36d7983603adeb973f3643db4",
-    "version": "0.6.0",
-    "ref": "v0.6.0",
+    "commit": "ec049dc98a11595d0683678b347823a2937d8fff",
+    "version": "0.11.0",
+    "ref": "v0.11.0",
     "snapshot": false,
     "private": false,
-    "sha256": "bcc491270d19f6fa6f0481fa8206db8caa906a651064a21742465ed4498bfb07",
+    "sha256": "54e35fa9f2edbe430f98090164098ef111de94ffeb20f7ae4f1e4e73fa09422d",
     "revision": 0
   },
   "shell-charm-progress": {
     "repository": "mikeoertli/shell-charm-progress",
-    "commit": "681033c27709be3c7957185021c1a47ba8773b13",
-    "version": "1.1.0",
-    "ref": "v1.1.0",
+    "commit": "9bb0bb2dc2242c4436f60fe5d2e490683e6b5b36",
+    "version": "1.2.0",
+    "ref": "v1.2.0",
     "snapshot": false,
     "private": false,
-    "sha256": "6f7347b0c9ba05566daa462b43f38704d6e1a9c894f8421a19abce39f9b86b37",
+    "sha256": "5ae083d0d27ee2b67bb9d9e2a5fe55dc9db9ad6928b374339b1df23297dcad21",
     "revision": 0
   }
 }
